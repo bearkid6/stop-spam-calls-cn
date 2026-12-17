@@ -1,0 +1,367 @@
+{
+  "checked_on": "2026-12-17",
+  "items": [
+    {
+      "id": "npc-pipl",
+      "title": "中华人民共和国个人信息保护法",
+      "publisher": "中国人大网",
+      "url": "http://www.npc.gov.cn/npc/c2/c30834/202108/t20210820_313088.html",
+      "checked_on": "2026-12-17",
+      "status": "verified",
+      "used_for": "第十三条、第十五条、第十六条、第二十四条、第四十四条、第四十五条、第四十七条、第五十条、第六十条、第六十五条的原文",
+      "note": "页面标题为该法，并写明 2021年8月20日通过。本仓库法条摘录与此页核对。"
+    },
+    {
+      "id": "cac-pipl",
+      "title": "中华人民共和国个人信息保护法（转载）",
+      "publisher": "中央网络安全和信息化委员会办公室 / 国家互联网信息办公室",
+      "url": "https://www.cac.gov.cn/2021-08/20/c_1631050028355286.htm",
+      "checked_on": "2026-12-17",
+      "status": "verified",
+      "used_for": "同一法律文本的官方转载，页面写明来源为中国人大网",
+      "note": "引用时仍以中国人大网文本为第一来源。"
+    },
+    {
+      "id": "gov-sms-2026",
+      "title": "通信短信息服务管理规定（工业和信息化部令第74号）",
+      "publisher": "中国政府网（国务院公报）",
+      "url": "https://www.gov.cn/gongbao/2026/issue_12766/202605/content_7070600.html",
+      "checked_on": "2026-12-17",
+      "status": "verified",
+      "used_for": "第二十二条、第二十三条、第二十七条、第二十九条、第四十条第三项",
+      "note": "公报写明：2025年12月1日部务会议审议通过，2026年2月9日公布，自2026年5月1日起施行。"
+    },
+    {
+      "id": "miit-sms-2026",
+      "title": "通信短信息服务管理规定",
+      "publisher": "工业和信息化部",
+      "url": "https://www.miit.gov.cn/zcfg/xxtxl/art/2026/art_20183ad07ad740f7b59bb5b1212df241.html",
+      "checked_on": "2026-12-17",
+      "status": "verified",
+      "used_for": "工信部政策法规库中的同一规定。前言写的是 2015年令第31号公布、根据2026年2月9日令第74号修订",
+      "note": "与国务院公报的前言表述不完全相同。本仓库引用的条款正文以国务院公报为准，不从这一页另抄一套。"
+    },
+    {
+      "id": "gxca-donotcall",
+      "title": "营销电话频繁骚扰？全国“骚扰电话拒接”服务来帮你",
+      "publisher": "广西壮族自治区通信管理局，来源注明中国信息通信研究院",
+      "url": "https://gxca.miit.gov.cn/xwdt/xydt/art/2023/art_2a33aa2669474a6ea2a1ccdf7b886d35.html",
+      "checked_on": "2026-12-17",
+      "status": "verified",
+      "used_for": "三大运营商“骚扰电话拒接”的开通方式。页面发布日期为 2023-07-15",
+      "note": "这是目前核对到的、把三家开通方式写在同一页的监管转载。公众号菜单可能已经改版，页面本身没有写 2026 年的菜单截图。对不上时打客服。"
+    },
+    {
+      "id": "telecom-agreement",
+      "title": "天翼防骚扰用户协议",
+      "publisher": "中国电信",
+      "url": "https://donotcall.189.cn/agreement.html",
+      "checked_on": "2026-12-17",
+      "status": "verified",
+      "used_for": "天翼防骚扰的服务范围、短信拒接试点省份、以及存在可另购的增值功能",
+      "note": "协议写明本版本发布日期 2019-07-15，更新日期 2024-04-18，生效日期 2024-04-25。短信拒接写明试点省份为上海、江苏、福建、广东。协议同时写到用户可选择订购增值服务并按天收费，以及“天翼防骚扰+”。"
+    },
+    {
+      "id": "12321-guide",
+      "title": "投诉指南",
+      "publisher": "12321网络不良与垃圾信息举报受理中心",
+      "url": "https://www.12321.cn/single?tpl=guide",
+      "checked_on": "2026-12-17",
+      "status": "verified",
+      "used_for": "受理范围、投诉方式、不要修改垃圾短信原文、助手 App 目前仅支持安卓",
+      "note": "页面写明投诉方式包括网站、App、微信公众号“12321受理中心”、电话 010-12321（主要受理咨询）、邮箱 abuse@12321.cn（咨询和 eml 垃圾邮件）。"
+    },
+    {
+      "id": "12321-institution",
+      "title": "机构介绍",
+      "publisher": "12321网络不良与垃圾信息举报受理中心",
+      "url": "https://www.12321.cn/single?tpl=institution",
+      "checked_on": "2026-12-17",
+      "status": "verified",
+      "used_for": "12321 的设立依据和投诉方式。同样写明手机 App 目前仅支持安卓",
+      "note": "机构介绍写明：中国互联网协会受工业和信息化部委托设立。"
+    },
+    {
+      "id": "12321-home",
+      "title": "12321网络不良与垃圾信息举报受理中心首页",
+      "publisher": "12321网络不良与垃圾信息举报受理中心",
+      "url": "https://12321.cn/",
+      "checked_on": "2026-12-17",
+      "status": "verified",
+      "used_for": "在线举报入口",
+      "note": "2026-12-17 首页可以打开。"
+    },
+    {
+      "id": "isc-harmony",
+      "title": "12321助手 APP（鸿蒙版）正式发布",
+      "publisher": "中国互联网协会",
+      "url": "https://www.isc.org.cn/article/23255736089047040.html",
+      "checked_on": "2026-12-17",
+      "status": "verified",
+      "used_for": "说明协会曾在 2024-12-23 发布鸿蒙版新闻，新闻没有给出下载地址",
+      "note": "这则新闻是真的，但不能据此写成“现在仍能下载鸿蒙版”。12321 官网同日仍写仅支持安卓。见未核实项。"
+    },
+    {
+      "id": "getsimnum",
+      "title": "全国移动电话卡“一证通查”",
+      "publisher": "中国信息通信研究院（页面自述：工信部指导，工信部反诈中心与基础电信企业、移动转售企业共同推出）",
+      "url": "https://getsimnum.caict.ac.cn/",
+      "checked_on": "2026-12-17",
+      "status": "verified",
+      "used_for": "查询本人居民身份证下在网移动电话卡数量的官方网页、48 小时短信回复、端口 10699000、客服热线",
+      "note": "页面标题在 HTML 中。说明文字（48 小时内短信通知、公益性服务、客服热线 10000 / 10086 / 10010 / 10099、查询入口和常见问题）从该站 2026-12-17 仍在提供的前端脚本中读出。该页查询的是电话卡数量，脚本里没有“互联网账号”字样。不要在这个页面填写信息给任何其他网站。"
+    },
+    {
+      "id": "gov-internet-accounts",
+      "title": "“一证通查”可查互联网应用增至25款",
+      "publisher": "中国政府网，来源新华社，消息来自工业和信息化部",
+      "url": "https://www.gov.cn/lianbo/bumen/202412/content_6990472.htm",
+      "checked_on": "2026-12-17",
+      "status": "verified",
+      "used_for": "互联网账号一证通查的入口描述：工信微报 → 服务 → 政务服务 → 一证通查",
+      "note": "稿件日期 2024-12-01，写明可查应用增至 25 款，并点名了当日新增的 9 款。2026-12 没有重新数过应用数量，以查询页当时列出的为准。菜单如果改了，在“工信微报”里搜索“一证通查”。"
+    },
+    {
+      "id": "miit-appeal",
+      "title": "电信用户申诉受理中心",
+      "publisher": "工业和信息化部",
+      "url": "https://yhssglxt.miit.gov.cn/web/home",
+      "checked_on": "2026-12-17",
+      "status": "verified",
+      "used_for": "电信服务争议的申诉入口、先向企业投诉、15 日、咨询电话 12381 转 1、通信地址",
+      "note": "网站标题为“电信用户申诉受理中心”。申诉条件、不予受理情形、12381转1、地址“北京市西城区月坛南街11号”，从该站 2026-12-17 的页面脚本中读出。申诉须知页面与首页同一站点：https://yhssglxt.miit.gov.cn/web/appeal 与 https://yhssglxt.miit.gov.cn/web/centerDescription 。这是和电信业务经营者之间的服务争议，不是所有骚扰电话的万能投诉箱。"
+    },
+    {
+      "id": "gov-nfra-2024",
+      "title": "关于金融消费者权益保护相关工作安排的公告（2024年第1号）",
+      "publisher": "中国政府网，国家金融监督管理总局、中国人民银行、中国证监会",
+      "url": "https://www.gov.cn/zhengce/zhengceku/202406/content_6960074.htm",
+      "checked_on": "2026-12-17",
+      "status": "verified",
+      "used_for": "哪一类金融机构的消费投诉由谁接收转办",
+      "note": "公告写明：金融监管总局统一接收转办对银行业金融机构（含信托公司、消费金融公司等非银行金融机构）、保险机构的投诉；人民银行接收转办对非银行支付机构、征信机构的投诉；证监会对证券期货基金业。公告正文没有写热线号码。2023年第1号公告同时废止。"
+    },
+    {
+      "id": "nfra-home",
+      "title": "国家金融监督管理总局网站首页",
+      "publisher": "国家金融监督管理总局",
+      "url": "https://www.nfra.gov.cn/cn/view/pages/index/index.html",
+      "checked_on": "2026-12-17",
+      "status": "partial",
+      "used_for": "首页公开文本中的“银行业保险业消费投诉热线：12378”",
+      "note": "2026-12-17 首页 HTML 是脚本壳，无脚本源码里读不到热线句子。当日检索到的首页公开文本含有这行热线。使用前请再看一眼首页。若首页已不再公示 12378，以首页为准，不要打本手册抄下来的号码。"
+    },
+    {
+      "id": "wuhan-96110",
+      "title": "反诈利器再添新成员",
+      "publisher": "武汉市公安局网站，文内来源标注为中国警察网",
+      "url": "https://gaj.wuhan.gov.cn/jmzx/jfts/202506/t20250626_2601161.html",
+      "checked_on": "2026-12-17",
+      "status": "verified",
+      "used_for": "96110 的用途，以及它和报警的区别；页面介绍了国家反诈中心 App，但没有提供本仓库可以转贴的应用商店链接",
+      "note": "发布日期 2025-06-26。页面说明 96110 于 2019年11月8日启用，用于预警劝阻、防骗咨询和涉诈举报；接到 96110 来电应接听。页脚报警电话写的是 027-110。2026-12-17 打开该页，正文中能检索到 96110 与国家反诈中心。"
+    },
+    {
+      "id": "cac-12377",
+      "title": "违法和不良信息举报中心",
+      "publisher": "中央网信办（国家互联网信息办公室）",
+      "url": "https://www.12377.cn/",
+      "checked_on": "2026-12-17",
+      "status": "partial",
+      "used_for": "确认这个网站是中央网信办违法和不良信息举报中心",
+      "note": "2026-12-17 能打开首页，页脚为该中心。首页没有看到一份“个人信息保护投诉”的受理清单，因此不把所有个保投诉都写成一定在这里受理，也不把“拨打 12377”写成已核对的步骤。"
+    },
+    {
+      "id": "apple-filter",
+      "title": "在 iPhone 上筛选和屏蔽通话",
+      "publisher": "Apple 支持（中国）",
+      "url": "https://support.apple.com/zh-cn/guide/iphone/iphe4b3f7823/ios",
+      "checked_on": "2026-12-17",
+      "status": "verified",
+      "used_for": "当前用户指南中的路径：设置 > App > 电话；静音未知号码；过滤未知来电和垃圾来电；屏蔽联系人",
+      "note": "菜单随 iOS 版本变化。官方文档使用“设置 > App > 电话”。静音未知号码会把未存入通讯录的来电静音并送进语音信箱。"
+    },
+    {
+      "id": "apple-unknown",
+      "title": "在 iPhone 上管理未知来电",
+      "publisher": "Apple 支持（中国）",
+      "url": "https://support.apple.com/zh-cn/111106",
+      "checked_on": "2026-12-17",
+      "status": "verified",
+      "used_for": "未知来电的筛选、静音和过滤。页面发布日期为 2026年9月25日",
+      "note": "文档写明：把重要号码存进通讯录；若拨打紧急服务电话，通话筛选会关闭 24 小时；漫游时不筛选来电。"
+    },
+    {
+      "id": "apple-safety",
+      "title": "屏蔽、筛选和过滤通信",
+      "publisher": "Apple 支持（中国）",
+      "url": "https://support.apple.com/zh-cn/guide/personal-safety/ipsac1e87c54/web",
+      "checked_on": "2026-12-17",
+      "status": "verified",
+      "used_for": "较旧系统里管理已屏蔽联系人的路径",
+      "note": "该页写明 iOS 18 及更低版本可通过“设置 > 电话 > 屏蔽的联系人”管理。发布日期标注为 2026年2月。"
+    },
+    {
+      "id": "huawei-hos5",
+      "title": "过滤拦截骚扰电话",
+      "publisher": "华为官网",
+      "url": "https://consumer.huawei.com/cn/support/content/zh-cn16070789/",
+      "checked_on": "2026-12-17",
+      "status": "verified",
+      "used_for": "HarmonyOS 5.0、5.1、6.0 的骚扰电话拦截路径",
+      "note": "页面写明适用这些版本。陌生号码识别需要联网，并会调用通讯录、读取并传送短信内容等权限。是否开启由用户自己决定。"
+    },
+    {
+      "id": "huawei-hos4",
+      "title": "过滤拦截骚扰电话",
+      "publisher": "华为官网",
+      "url": "https://consumer.huawei.com/cn/support/content/zh-cn15913413/",
+      "checked_on": "2026-12-17",
+      "status": "verified",
+      "used_for": "HarmonyOS 2.0、3.0、3.1、4.0、4.2、4.3 的骚扰拦截路径",
+      "note": "页面用图标表示电话 App 里的菜单键，文字步骤是：骚扰拦截 > 拦截规则，或手机管家 / 平板管家 > 骚扰拦截。黑名单支持添加号码和“开头号码匹配”。"
+    },
+    {
+      "id": "oppo-pdf",
+      "title": "ColorOS 安全隐私说明（含骚扰拦截）",
+      "publisher": "OPPO 官网",
+      "url": "https://www.oppo.com/content/dam/oppo/cn/support/service-news/wnjizhinan250509.pdf",
+      "checked_on": "2026-12-17",
+      "status": "partial",
+      "used_for": "OPPO 官方 PDF 中关于骚扰拦截的步骤",
+      "note": "2026-12-17 该 PDF 可以下载，文件内标题元数据为 250509。正文主要是图片，内嵌文件名包括“骚扰拦截”。检索工具读出的步骤是：拨号或短信 → 骚扰拦截 → 右上角“拦截规则设置” → 来电拦截规则或信息拦截规则。本次没有逐张看图，菜单以你的 ColorOS 为准。"
+    },
+    {
+      "id": "vivo-y75s",
+      "title": "vivo Y75s 使用手册中的骚扰拦截",
+      "publisher": "vivo 官网",
+      "url": "https://www.vivo.com.cn/instructions/index?modelName=PD1708&pageId=26681",
+      "checked_on": "2026-12-17",
+      "status": "verified",
+      "used_for": "这一份使用手册里的黑名单路径",
+      "note": "页面标题为 vivo Y75s 使用手册，地址参数 modelName=PD1708。手册写明：设置 > 电话；长按联系人可加入黑名单；取消路径为设置 > 电话 > 骚扰拦截 > 拦截黑名单。手册声明内容仅适用于该机型的最新系统版本。新款 OriginOS 的菜单本次没有另找一份官方手册逐项核对。"
+    },
+    {
+      "id": "xiaomi-filter",
+      "title": "How to filter spam calls?",
+      "publisher": "小米全球支持",
+      "url": "https://www.mi.com/global/support/faq/details/KA-539342/",
+      "checked_on": "2026-12-17",
+      "status": "partial",
+      "used_for": "小米官方支持页上的英文步骤",
+      "note": "页面语言是英文：Phone → 右上角三点 → Settings → Caller ID & spam → Filter spam calls。页脚版权写到 2026。没有找到一份当前的简体中文支持文章可以核对大陆版菜单的中文名称。"
+    },
+    {
+      "id": "xiaomi-block",
+      "title": "How to block or unblock a phone number?",
+      "publisher": "小米全球支持",
+      "url": "https://www.mi.com/global/support/faq/details/KA-538477/",
+      "checked_on": "2026-12-17",
+      "status": "partial",
+      "used_for": "小米官方支持页上的拉黑步骤（英文）",
+      "note": "Blocked numbers 中可以打开 Unknown，或 Add a number。也可以在联系人里 Block numbers。中文菜单名称未能在简体中文支持页核实。"
+    },
+    {
+      "id": "xiaomi-whitepaper",
+      "title": "MIUI 12 安全与隐私白皮书",
+      "publisher": "小米",
+      "url": "https://trust.mi.com/pdf/MIUI_Security_and_Privacy_White_Paper_CN_April_2020.pdf",
+      "checked_on": "2026-12-17",
+      "status": "partial",
+      "used_for": "说明小米 2020 年的系统里已有骚扰拦截功能，不能当作现在的菜单路径",
+      "note": "白皮书日期为 2020年4月，并写明内容可能变更。只用来说明“曾经有这项功能”，不用来指导现在点哪里。"
+    }
+  ],
+  "unverified": [
+    {
+      "id": "12321-ios",
+      "item": "12321 助手有没有 iOS 版",
+      "checked": "2026-12-17 打开 12321 投诉指南和机构介绍。两页都写“目前仅支持安卓手机”，下载地址写的是 http://jbzs.12321.cn/ 。两页都没有 iOS 或 App Store。",
+      "result": "按官网现有文字，没有 iOS 版。是否存在官网没写的 iOS 版，未能核实。不要从不明网站下载所谓苹果版。"
+    },
+    {
+      "id": "12321-harmony-download",
+      "item": "12321 助手鸿蒙版现在还能不能下载",
+      "checked": "中国互联网协会 2024-12-23 的新闻说鸿蒙版已发布，新闻里没有下载链接。12321 官网 2026-12-17 的投诉方式仍只写安卓。",
+      "result": "两处官方信息不一致。鸿蒙版现在是否仍提供下载，未能核实。"
+    },
+    {
+      "id": "12321-apk-page",
+      "item": "http://jbzs.12321.cn/ 下载页上的具体说明",
+      "checked": "2026-12-17 打开该下载页超时，没有读到页面正文。安卓这一结论来自 12321 官网另外两页的文字，不是来自下载页本身。",
+      "result": "下载页内容未能核实。"
+    },
+    {
+      "id": "cmcc-sms-code",
+      "item": "中国移动短信免打扰是否有全国统一开通代码",
+      "checked": "信通院经通信管理局转载的全国说明里，只核对到电话拦截代码 KTFSR。没有在同一份全国说明里看到短信开通代码。",
+      "result": "不把任何短信开通代码写成全国步骤。请拨打 10086 询问“通信短信息防侵扰”或“短信免打扰”，或按短信正文里写的拒绝方式操作。"
+    },
+    {
+      "id": "unicom-menu-2026",
+      "item": "“联通助理”现在的菜单是不是仍叫“智能消息 → 手机管家”",
+      "checked": "2023-07-15 的全国说明写的是这一路径。2026-12 没有登录该公众号复核。",
+      "result": "菜单是否已改，未能核实。找不到就拨打 10010。"
+    },
+    {
+      "id": "telecom-sms-other-provinces",
+      "item": "天翼防骚扰的短信拒接是否已经超出试点省份",
+      "checked": "2024-04-25 生效的用户协议仍写试点省份为上海、江苏、福建、广东。没有找到更晚的官方页面改写这份名单。",
+      "result": "其他省份能否使用短信拒接，未能核实。"
+    },
+    {
+      "id": "cbn-steps",
+      "item": "中国广电的骚扰电话拒接开通步骤",
+      "checked": "一证通查页面脚本列出客服热线 10099，但没有写广电的防骚扰开通步骤。三大运营商那份说明没有包括广电。",
+      "result": "开通步骤未能核实。广电用户请拨打 10099 询问，本手册不编造短信代码。"
+    },
+    {
+      "id": "xiaomi-zh-menu",
+      "item": "小米 / 红米当前大陆版系统的中文菜单名称",
+      "checked": "只有全球英文支持页，以及 2020 年白皮书。",
+      "result": "中文逐步路径未能核实。请在电话 App 里查找拦截、骚扰或黑名单，或对照英文支持页的位置去点。"
+    },
+    {
+      "id": "vivo-new-os",
+      "item": "较新的 OriginOS 机型是否仍使用 Y75s 手册里的路径",
+      "checked": "只核对了 vivo 官网 Y75s 手册这一份。",
+      "result": "新系统菜单未能按机型核实。请在设置中搜索“骚扰拦截”。"
+    },
+    {
+      "id": "oppo-screenshot",
+      "item": "OPPO 官方 PDF 图片里的步骤是否与检索文本完全一致",
+      "checked": "PDF 可以下载，正文是图片。步骤文字来自检索工具对该 PDF 的读取，本次没有逐张看图。",
+      "result": "视为未能用肉眼复核。菜单对不上时，在系统设置里搜索“骚扰拦截”。"
+    },
+    {
+      "id": "12377-scope",
+      "item": "12377 是否受理全部个人信息保护投诉，以及是否公布电话 12377",
+      "checked": "首页能确认它是中央网信办违法和不良信息举报中心。首页没有看到个保投诉的分项范围，也没有看到“请拨打 12377”的操作句。",
+      "result": "受理范围和电话步骤未能核实。需要举报网络违法和不良信息时，使用 https://www.12377.cn/ 。个保投诉交给哪一个部门，要看事情本身，见《个人信息保护法》第六十条、第六十五条。"
+    },
+    {
+      "id": "12363",
+      "item": "中国人民银行投诉热线是否仍是某个固定号码",
+      "checked": "2024年第1号公告规定人民银行接收转办非银行支付机构、征信机构的投诉，公告正文没有写号码。已被废止的 2023年第1号公告里出现过一个号码，不能再当作现行依据。本次没有打开人民银行网站复核。",
+      "result": "热线号码未能核实。请到中国人民银行网站查看现行联系方式。"
+    },
+    {
+      "id": "12315",
+      "item": "全国 12315 平台当前网址和受理说明",
+      "checked": "2026-12-17 连接 www.12315.cn 时连接被断开，没有读到页面。",
+      "result": "未能核实，第一版不收录，也不编造操作步骤。"
+    },
+    {
+      "id": "antifraud-store",
+      "item": "“国家反诈中心” App 的应用商店页面",
+      "checked": "武汉市公安局网站介绍了这个 App，没有附上可以核验的商店链接。本次没有打开各应用商店。",
+      "result": "下载页未能核实。不要使用别人发来的安装包。若要安装，只在手机自带应用商店搜索官方名称。"
+    },
+    {
+      "id": "nfra-hotline-dom",
+      "item": "12378 是否仍显示在金融监管总局首页",
+      "checked": "检索到的首页公开文本有“银行业保险业消费投诉热线：12378”。无脚本 HTML 里没有这行字，本次没有用浏览器把首页渲染出来再看一遍。",
+      "result": "号码来自检索文本，未能在渲染后的页面上复核。拨打前看一眼 https://www.nfra.gov.cn/ 。"
+    }
+  ]
+}

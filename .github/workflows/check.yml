@@ -1,0 +1,22 @@
+name: Check handbook
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+      - name: Rebuild and compare docs
+        run: python3 scripts/build.py --check
+      - name: Test the letter generator
+        run: node scripts/test_generator.mjs

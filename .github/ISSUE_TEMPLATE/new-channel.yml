@@ -1,0 +1,43 @@
+name: 建议新渠道
+description: 建议补充一个官方存在的受理、查询或拦截入口
+title: "[新渠道] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        只建议你能打开的官方页面。请不要推荐付费删数据、代投诉或来路不明的拦截软件。
+  - type: input
+    id: name
+    attributes:
+      label: 渠道名称
+      placeholder: 某省通信管理局电信用户申诉
+    validations:
+      required: true
+  - type: input
+    id: url
+    attributes:
+      label: 官方网址
+      placeholder: https://
+    validations:
+      required: true
+  - type: input
+    id: date
+    attributes:
+      label: 你打开页面的日期
+      placeholder: 2026-12-17
+    validations:
+      required: true
+  - type: textarea
+    id: scope
+    attributes:
+      label: 它受理什么，不受理什么
+      description: 用页面上的原话概括。页面没写的范围请标明「页面未说明」。
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: 页面上写的操作步骤
+      description: 按页面顺序。没有写步骤就写「页面未给出步骤」。
+    validations:
+      required: true
